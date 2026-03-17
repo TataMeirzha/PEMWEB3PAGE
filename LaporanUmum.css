@@ -1,0 +1,133 @@
+/* ===== GLOBAL ===== */
+
+body{
+background:#f4f6f9;
+font-family: Arial, sans-serif;
+}
+
+
+/* ===== HEADER ===== */
+
+header{
+background: linear-gradient(135deg,#28a745,#20c997);
+color:white;
+padding:50px 20px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+header p{
+opacity:0.9;
+}
+
+
+/* ===== BANNER ===== */
+
+img[alt="banner"]{
+width:100%;
+border-radius:12px;
+margin-bottom:30px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+/* ===== CARD ===== */
+
+.card{
+border:none;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card h2{
+font-weight:600;
+margin-bottom:20px;
+}
+
+
+/* ===== FORM ===== */
+
+label{
+font-weight:600;
+margin-top:10px;
+}
+
+input, select{
+border-radius:6px !important;
+padding:10px !important;
+}
+
+input:focus, select:focus{
+border-color:#28a745 !important;
+box-shadow:0 0 5px rgba(40,167,69,0.3) !important;
+}
+
+
+/* ===== BUTTON ===== */
+
+button{
+border-radius:6px !important;
+font-weight:600;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+
+/* ===== TABLE ===== */
+
+table{
+margin-top:10px;
+}
+
+table th{
+background:#28a745 !important;
+color:white;
+}
+
+table tr:hover{
+background:#f1f1f1;
+}
+
+
+/* ===== DELETE BUTTON ===== */
+
+.delete-btn{
+background:#dc3545;
+color:white;
+border:none;
+padding:6px 10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.delete-btn:hover{
+background:#bb2d3b;
+}
+
+/* === MAIN CARD (WRAPPER BESAR) === */
+
+.main-card{
+background:white;
+border-radius:16px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+padding:30px;
+max-width:1100px;
+margin:auto;
+}
+
+.main-card .card{
+border:none;
+}

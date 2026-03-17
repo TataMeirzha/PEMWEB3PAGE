@@ -1,0 +1,175 @@
+/* === GLOBAL === */
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f6f9;
+color:#333;
+}
+
+
+/* === HEADER / HERO === */
+
+header{
+background:linear-gradient(135deg,#28a745,#20c997);
+color:white;
+padding:40px 20px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+header p{
+opacity:0.9;
+}
+
+
+/* === BANNER === */
+
+img[alt="banner"]{
+display:block;
+width:100%;
+height:auto;
+border-radius:10px;
+margin-bottom:30px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* === CONTAINER === */
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+margin-top:30px;
+}
+
+
+/* === CARD === */
+
+.card{
+background:white;
+padding:25px;
+margin-bottom:25px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+h2{
+margin-top:0;
+margin-bottom:20px;
+font-weight:600;
+}
+
+
+/* === FORM === */
+
+label{
+font-weight:600;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:6px;
+transition:0.2s;
+}
+
+input:focus, select:focus{
+outline:none;
+border-color:#28a745;
+box-shadow:0 0 5px rgba(40,167,69,0.3);
+}
+
+
+/* === BUTTON === */
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+transition:0.2s;
+}
+
+button:hover{
+background:#218838;
+}
+
+
+/* === TABLE === */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+th, td{
+padding:12px;
+border:1px solid #eee;
+text-align:left;
+}
+
+th{
+background:#28a745;
+color:white;
+font-weight:600;
+}
+
+tr:nth-child(even){
+background:#f9f9f9;
+}
+
+tr:hover{
+background:#f1f1f1;
+}
+
+
+/* === DELETE BUTTON === */
+
+.delete-btn{
+background:#dc3545;
+padding:6px 10px;
+border-radius:4px;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.delete-btn:hover{
+background:#c82333;
+}
+
+/* === MAIN CARD (WRAPPER BESAR) === */
+
+.main-card{
+background:white;
+border-radius:16px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+padding:30px;
+max-width:1100px;
+margin:auto;
+}
+
+.main-card .card{
+border:none;
+}

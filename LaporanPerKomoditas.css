@@ -1,0 +1,36 @@
+body{
+background:#f4f6f9;
+font-family:Arial, sans-serif;
+}
+
+header{
+background:linear-gradient(135deg,#28a745,#20c997);
+}
+
+.card{
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+font-weight:bold;
+}
+
+select{
+margin-top:10px;
+}
+
+/* === MAIN CARD (WRAPPER BESAR) === */
+
+.main-card{
+background:white;
+border-radius:16px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+padding:30px;
+max-width:1100px;
+margin:auto;
+}
+
+.main-card .card{
+border:none;
+}
